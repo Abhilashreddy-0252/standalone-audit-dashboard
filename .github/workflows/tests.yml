@@ -1,0 +1,26 @@
+name: Test dashboard
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: node --check static/app.js && node --check static/review.js
+      - name: Check generated SQL and demo inputs
+        run: |
+          python -m database.build_sql
+          python -c "from services.demo import examples; examples()"
+          git diff --exit-code -- database sample_data
