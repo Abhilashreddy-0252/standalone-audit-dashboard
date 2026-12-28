@@ -1,0 +1,2 @@
+Hostname,auditTimestamp,ErrorMessage,RDPStatus,FirewallPublicProfile,FirewallPrivateProfile,FirewallDomainProfile,USBStorStatus
+,,,Yes,Enabled,Disabled,Enabled,Enabled

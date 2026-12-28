@@ -1,0 +1,5 @@
+Hostname,auditTimestamp,ErrorMessage,InterfaceName,State,AdminState
+,,,Ethernet,Connected,Enabled
+,,,Wi-Fi,Connected,Enabled
+,,,LAN 0,Disconnected,Enabled
+,,,LAN 1,Disconnected,Enabled
