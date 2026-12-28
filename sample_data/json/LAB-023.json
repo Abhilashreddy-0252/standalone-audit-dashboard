@@ -1,0 +1,158 @@
+{
+  "auditMetadata": {
+    "Hostname": "LAB-023",
+    "AuditEndTime": "2026-12-02 10:15:00",
+    "PreferredIP": "192.0.2.23",
+    "ToolVersion": "Synthetic"
+  },
+  "tables": {
+    "timestamps": [
+      {
+        "Hostname": "LAB-023",
+        "AuditEndTime": "2026-12-02 10:15:00"
+      }
+    ],
+    "systemInfo": [
+      {
+        "Hostname": "LAB-023",
+        "PrimaryIP": "192.0.2.23",
+        "SerialNumber": "TEST-0023",
+        "OSName": "Windows 11 Pro",
+        "LicenseStatus": "Not Licensed",
+        "auditTimestamp": "2026-12-02 10:15:00"
+      }
+    ],
+    "Status": [
+      {
+        "RDPStatus": "Yes",
+        "FirewallDomainProfile": "Enabled",
+        "FirewallPrivateProfile": "Enabled",
+        "FirewallPublicProfile": "Enabled",
+        "USBStorStatus": "Disabled"
+      }
+    ],
+    "localUsers": [
+      {
+        "Username": "staff",
+        "Enabled": true
+      },
+      {
+        "Username": "support",
+        "Enabled": false
+      },
+      {
+        "Username": "Guest",
+        "Enabled": false
+      }
+    ],
+    "localAdmins": [
+      {
+        "Name": "staff"
+      },
+      {
+        "Name": "support"
+      }
+    ],
+    "InstalledPrograms": [
+      {
+        "ProgramName": "Defender"
+      },
+      {
+        "ProgramName": "AnyDesk"
+      }
+    ],
+    "Interfaces": [
+      {
+        "InterfaceName": "Ethernet",
+        "AdminState": "Enabled",
+        "State": "Connected"
+      }
+    ],
+    "PortableDevices": [
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo0"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo1"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo2"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo3"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo4"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo5"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo6"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo7"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo8"
+      },
+      {
+        "FriendlyName": "Flash disk",
+        "DeviceName": "Demo9"
+      }
+    ],
+    "portabledevices2": [],
+    "ServiceStatus": [
+      {
+        "ServiceName": "bthserv",
+        "InitialStatus": "Running"
+      }
+    ],
+    "LastUpdate": [
+      {
+        "InstalledOn": "2026-10-25"
+      }
+    ],
+    "ErrorMessages": [],
+    "AutoPlay": [
+      {
+        "Status": "Disabled"
+      }
+    ],
+    "SharedFolders": [
+      {
+        "ShareName": "Example",
+        "EveryoneAccess": "Read"
+      }
+    ],
+    "PasswordPolicy": [
+      {
+        "PolicyName": "Minimum password length",
+        "PolicyValue": "12"
+      },
+      {
+        "PolicyName": "Lockout threshold",
+        "PolicyValue": "Never"
+      }
+    ],
+    "currentUser": [],
+    "NetAdapters": [],
+    "EstablishedConnections": [],
+    "OpenPorts": [],
+    "ConnectedShares": [],
+    "RunningProcesses": [],
+    "StartUpPrograms": [],
+    "scheduledtasks": [],
+    "AppliedGPO": [],
+    "functionmap": []
+  }
+}
